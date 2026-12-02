@@ -1,0 +1,25 @@
+Zeitraum,Variante,Verzoegerung Tage,Netto %,Max DD %
+Vorjahr,Standard,0,285.975,-30.543
+Vorjahr,Standard,1,335.762,-25.917
+Vorjahr,Standard,2,441.128,-22.0
+Vorjahr,Hebel 1x,0,107.441,-16.126
+Vorjahr,Hebel 1x,1,119.126,-13.365
+Vorjahr,Hebel 1x,2,143.571,-11.513
+Letzte 12 Monate,Standard,0,1.412,-42.476
+Letzte 12 Monate,Standard,1,-10.237,-48.379
+Letzte 12 Monate,Standard,2,-17.051,-49.205
+Letzte 12 Monate,Hebel 1x,0,4.673,-23.245
+Letzte 12 Monate,Hebel 1x,1,-1.786,-27.496
+Letzte 12 Monate,Hebel 1x,2,-5.977,-27.913
+Zeitraum Jan25-Okt26,Standard,0,152.016,-42.476
+Zeitraum Jan25-Okt26,Standard,1,170.128,-48.379
+Zeitraum Jan25-Okt26,Standard,2,213.684,-49.981
+Zeitraum Jan25-Okt26,Hebel 1x,0,72.66,-23.245
+Zeitraum Jan25-Okt26,Hebel 1x,1,77.826,-27.496
+Zeitraum Jan25-Okt26,Hebel 1x,2,89.998,-28.074
+Gesamt 24 Monate,Standard,0,278.914,-42.476
+Gesamt 24 Monate,Standard,1,280.759,-48.379
+Gesamt 24 Monate,Standard,2,342.101,-49.981
+Gesamt 24 Monate,Hebel 1x,0,113.865,-23.245
+Gesamt 24 Monate,Hebel 1x,1,112.598,-27.496
+Gesamt 24 Monate,Hebel 1x,2,127.471,-28.074
